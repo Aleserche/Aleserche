@@ -23,38 +23,16 @@
 |:---:|:---:|:---:|
 | Agent workflows, harnesses, context engineering, MCP | Python services, APIs, data-intensive systems, search | Reliability, observability, performance, infrastructure |
 
-## Selected impact
+## Engineering scope
 
-<table>
-<tr>
-<td width="33%" align="center">
+My work spans the full lifecycle of backend and AI-enabled systems — from understanding domain requirements and designing architecture to implementation, production operations, and continuous improvement.
 
-### 100 → 3,500–6,500
+- **Architecture & system design** — service boundaries, data models, integration contracts, and evolution of distributed systems.
+- **Performance & reliability** — profiling, query and search optimization, concurrency, caching, queues, and production incident analysis.
+- **AI-native engineering** — agent workflows, project-aware skills, MCP tooling, context engineering, and automated verification.
+- **Developer experience & operations** — CI/CD, architecture checks, integration environments, observability, and infrastructure automation.
 
-Candidates indexed per 5 minutes
-
-</td>
-<td width="33%" align="center">
-
-### 17 → 2
-
-Database queries for a candidate profile
-
-</td>
-<td width="33%" align="center">
-
-### Hours → near-instant
-
-LLM queue wait eliminated for cache hits
-
-</td>
-</tr>
-</table>
-
-- Reworked an LLM-backed processing queue: batched cache lookup separated requests that needed generation from cache hits, removing long waits for the common path.
-- Built an agent-assisted defect workflow from evidence collection and reproduction through tests, review, pull requests, and post-deployment checks. Release decisions remained with engineers.
-- Implemented MCP integrations, dashboard-generation tooling, and OAuth authorization for MCP clients.
-- Designed executable architecture constraints and automated checks to keep changes—including agent-generated code—inside explicit system boundaries.
+I focus on making systems understandable, maintainable, measurable, and safe to change — whether the changes are written by engineers or AI agents.
 
 ## AI-native engineering
 
