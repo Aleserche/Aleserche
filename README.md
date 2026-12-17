@@ -74,7 +74,7 @@ I treat coding agents as engineering systems, not autocomplete tools. The work i
 
 | Area | Technologies |
 |---|---|
-| Languages | Python · TypeScript · JavaScript · Go (基础 level) |
+| Languages | Python · TypeScript · JavaScript · Go (basic) |
 | Backend | FastAPI · Node.js · SQLAlchemy · Pydantic |
 | Data & search | PostgreSQL · Elasticsearch · OpenSearch · Redis |
 | Messaging | RabbitMQ |
