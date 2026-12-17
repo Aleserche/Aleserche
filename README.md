@@ -1,56 +1,64 @@
-# AI-Native Software Engineer
+# Alexander Shaikhanov
 
-16+ years of software engineering experience, with a strong background in backend development, software architecture, and distributed systems.
+**AI-Native Software Engineer · Senior Backend Engineer**
 
-My current focus is AI-native engineering: designing software architectures, development workflows, and engineering tools that enable AI agents to contribute to software development in a reliable, controlled, and verifiable way.
+16+ years in software engineering, with a strong foundation in backend systems, architecture, and distributed systems. I build production software and engineering workflows where AI agents can contribute safely, predictably, and with verifiable results.
 
-## Engineering focus
+My focus is not just using coding agents to generate code. It is designing the architecture, context, tools, and quality gates that make agentic software development an engineering discipline.
 
-- AI-native software architecture
-- Agentic development workflows
-- Context engineering and knowledge management
-- Architectural contracts and automated verification
-- Agent tooling, MCP, and guardrails
-- Backend systems and developer platforms
-- Observability and incident automation
+## What I work on
 
-## Engineering principles
+- **Agentic engineering:** agent-enabled development workflows, task orchestration, triage, and defect-resolution pipelines.
+- **Agent harnesses & context engineering:** project-specific skills, domain knowledge, constraints, and feedback loops for coding agents.
+- **MCP & developer tooling:** tools and integrations that expose project data and engineering capabilities to AI assistants.
+- **Architecture & verification:** executable architectural rules, AST-based checks, integration testing, and quality gates.
+- **Backend engineering:** Python services, APIs, data-intensive systems, search, queues, caching, and production reliability.
+- **Observability & operations:** metrics, logs, traces, incident diagnosis, and infrastructure automation.
 
-- Architecture should be explicit, enforceable, and machine-readable.
-- AI agents should operate within clearly defined boundaries.
-- Engineering decisions should be backed by evidence.
-- Automated verification should be an integral part of development.
-- Developer productivity should not come at the expense of reliability.
-- Complexity should be justified by actual requirements.
+## Selected engineering work
+
+- Improved candidate indexing throughput from **100 to 3,500–6,500 candidates per five minutes**, without adding compute capacity.
+- Reduced database queries for a candidate profile from **17 to 2**, while preserving API response behavior.
+- Reworked an LLM-backed processing queue where requests could wait for hours, introducing batched cache lookup and separating cache hits from requests that required generation.
+- Built an agent-assisted defect workflow spanning evidence collection, reproduction, tests, review, pull requests, and post-deployment checks. Release decisions remained with engineers.
+- Implemented MCP integrations, dashboard-generation tooling, and OAuth authorization for MCP clients.
+- Designed executable architecture constraints and automated checks to keep agent-generated changes within explicit system boundaries.
+
+## AI development environment
+
+**Coding environments:** OpenAI Codex, Claude Code, OpenCode  
+**Models and providers:** DeepSeek, GLM, OpenAI, Anthropic  
+**Agent tooling:** MCP, skills, context engineering, agent workflows, automated verification
+
+I work across multiple tools and model providers, choosing them according to the task rather than relying on a single agent or model.
 
 ## Technical background
 
-**Languages:** Python, TypeScript
+| Area | Technologies |
+|---|---|
+| Languages | Python, TypeScript, JavaScript; Go (basic) |
+| Backend | FastAPI, Node.js, SQLAlchemy, Pydantic |
+| Data | PostgreSQL, Elasticsearch, OpenSearch, Redis |
+| Messaging | RabbitMQ |
+| Testing & quality | pytest, Testcontainers, architectural tests, AST-based checks |
+| Infrastructure | Linux, Docker, Kubernetes, Proxmox VE |
+| IaC & GitOps | OpenTofu, GitLab, Argo CD |
+| Observability | Grafana, Prometheus, Loki, Tempo |
+| Automation | Activepieces, n8n |
 
-**Currently learning:** Go
+## Engineering principles
 
-**Backend:** FastAPI, Node.js, PostgreSQL, Redis, RabbitMQ, Elasticsearch, OpenSearch
+- Make architecture explicit and enforceable.
+- Give agents bounded capabilities and project-specific context.
+- Treat verification as part of implementation, not a final ceremony.
+- Preserve production behavior when migrating or refactoring systems.
+- Use evidence to evaluate engineering decisions.
+- Optimize for maintainability and operational reliability, not code generation speed alone.
 
-**Infrastructure:** Linux, Docker, Kubernetes, Proxmox VE
+## Self-hosted lab
 
-**Infrastructure as Code:** OpenTofu
+I maintain a personal infrastructure environment based on Proxmox VE and Kubernetes, with GitLab, Argo CD, OpenTofu, and an observability stack. It is a practical lab for infrastructure automation, distributed systems, and AI-native engineering workflows.
 
-**CI/CD & GitOps:** GitLab, Argo CD
+## Current interests
 
-**Observability:** Grafana, Prometheus, Loki, Tempo
-
-**Testing & Verification:** Testcontainers, architectural testing, automated quality gates
-
-**AI Engineering:** AI coding agents, MCP, skills, context engineering, automated verification
-
-## Self-hosted infrastructure
-
-I maintain a personal infrastructure environment based on Proxmox VE, covering container orchestration, infrastructure as code, GitOps, CI/CD, and observability.
-
-This environment serves as a practical engineering laboratory for infrastructure automation, distributed systems, and AI-native engineering workflows.
-
-## Professional interests
-
-I'm particularly interested in how software engineering practices must evolve as AI agents become active participants in the software development lifecycle.
-
-My goal is to make AI-native development a disciplined engineering practice rather than an unpredictable code generation process.
+Agent harness engineering, reliable multi-agent workflows, MCP-based developer tools, executable architecture, and the evolution of software engineering in the age of coding agents.
